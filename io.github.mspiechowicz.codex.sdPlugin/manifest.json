@@ -1,0 +1,64 @@
+{
+  "Name": "Codex Usage",
+  "Description": "Track 5-hour and weekly Codex usage and reset times using your Codex CLI login.",
+  "Author": "frogius",
+  "Version": "1.0.0",
+  "Icon": "icon",
+  "Category": "Codex Usage",
+  "CategoryIcon": "icon",
+  "SDKVersion": 2,
+  "CodePaths": {
+    "x86_64-unknown-linux-gnu": "x86_64-unknown-linux-gnu/bin/codex-usage",
+    "aarch64-unknown-linux-gnu": "aarch64-unknown-linux-gnu/bin/codex-usage"
+  },
+  "CodePathLin": "x86_64-unknown-linux-gnu/bin/codex-usage",
+  "Software": {
+    "MinimumVersion": "6.0"
+  },
+  "OS": [
+    {
+      "Platform": "linux",
+      "MinimumVersion": "0"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "5-Hour Limit",
+      "UUID": "io.github.mspiechowicz.codex.session",
+      "Icon": "icons/session",
+      "Tooltip": "How much of the 5-hour session limit is used and when it starts over. Press to read it again.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "icons/key-session",
+          "Title": "",
+          "ShowTitle": false
+        }
+      ],
+      "PropertyInspectorPath": "pi/inspector.html"
+    },
+    {
+      "Name": "Weekly Limit",
+      "UUID": "io.github.mspiechowicz.codex.weekly",
+      "Icon": "icons/weekly",
+      "Tooltip": "How much of the weekly limit is used and when it starts over. Press to read it again.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "icons/key-weekly",
+          "Title": "",
+          "ShowTitle": false
+        }
+      ],
+      "PropertyInspectorPath": "pi/inspector.html"
+    }
+  ]
+}
